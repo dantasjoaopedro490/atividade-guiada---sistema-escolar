@@ -1,0 +1,27 @@
+//1- Para não se confundir durante o projeto.
+//2- Para que possa ficar mais fácil trabalhar utilizando o PHP e HTML.
+########
+//1- Para cadastrar pessoas.
+//2- Serve para construir uma classe.
+//3- A diferenca de private e public é que o private é acessado dentro da
+classe, já o public pode ser acessado em qualquer lugar.
+//4- O $this serve para acessar os atributos e métodos dos objetos dentro de classes.
+//5- O getters serve para obter valores dos atributos privados de uma classe.
+########
+//1- É quando uma classe pega um atributo de outra classe usando o comando
+*extends*.
+//2- Por que o aluno é uma pessoa e pode reutilizar os atributos da classe pessoa.
+//3- Serve para calcular a média do aluno.
+//4- O aluno será reprovado.
+########
+//1- Disciplina, Formaçaão e Salário.
+//2- Nome, CPF, Email e Telefone.
+//3- Multiplica o salário pelo percentual de aumento e soma ao Salário original.
+//4- Por que podemos usar o comando *extends* e trazer para o codigo do
+*professor.php*.
+########
+//1- Cargo é a função que o funcionário exerce, ja o Setor é o departamento
+onde ele trabalha.
+//2- Para calcular o salário do funcionário.
+//3- Facilita na hora de criar as somas do salário e no cadastro dos 
+alunos, professores e funcionarios.
